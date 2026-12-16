@@ -1,0 +1,21 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4125056705911263206
+  },
+  "m_Name": "SoundBundleBuildData",
+  "acfFile": "",
+  "acbFiles": [
+    {
+      "formatType": 0,
+      "assetBundleFileName": "mc_5th_vlmessage_08.acb.bytes",
+      "cueSheetName": "mc_5th_vlmessage_08",
+      "spilitFileNum": 0
+    }
+  ]
+}
